@@ -1,7 +1,6 @@
 class Bugu < Formula
   desc "Run scripts and AI command-line tools on a schedule"
   homepage "https://github.com/ZeroZ-lab/bugu"
-  version "0.5.0"
   license "MIT"
 
   on_macos do
